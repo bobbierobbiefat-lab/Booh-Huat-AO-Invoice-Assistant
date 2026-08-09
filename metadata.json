@@ -1,0 +1,6 @@
+{
+  "name": "Boon Huat AP Invoice Assistant",
+  "description": "Accounts Payable invoice extraction assistant for Boon Huat Hardware & Supplies Pte Ltd to extract data from supplier invoices with confidence scoring and manual verification tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
